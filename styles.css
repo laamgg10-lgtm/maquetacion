@@ -1,0 +1,302 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body,
+html {
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    /* Fondo blanco como en la imagen */
+    overflow: hidden;
+}
+
+/* Estilo exacto para el título */
+.titulo-principal {
+    color: #444;
+    /* Color oscuro */
+    font-size: 22px;
+    font-weight: normal;
+    padding: 15px 20px;
+}
+
+/* Rejilla ajustada para dejarle espacio al título arriba */
+.rejilla {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    width: 100vw;
+    height: calc(100vh - 60px);
+    /* 60px es el espacio que ocupa el título */
+}
+
+/* En la foto el texto está arriba a la izquierda y es oscuro/legible */
+.caja {
+    padding: 8px 5px;
+    color: #222;
+    font-size: 11px;
+    text-align: left;
+}
+
+/* Colores variados */
+.caja1 {
+    background-color: #40e0d0;
+    height: 150px;
+}
+
+.caja2 {
+    background-color: #ffeb3b;
+    height: 150px;
+}
+
+.caja3 {
+    background-color: #03a9f4;
+    height: 150px;
+}
+
+.caja4 {
+    background-color: #e5c100;
+    height: 150px;
+}
+
+.caja5 {
+    background-color: #ff00ff;
+    height: 150px;
+}
+
+.caja6 {
+    background-color: #00ffff;
+    height: 150px;
+}
+
+.caja7 {
+    background-color: #ff8000;
+    height: 150px;
+}
+
+.caja8 {
+    background-color: #8000ff;
+    height: 150px;
+}
+
+.caja9 {
+    background-color: #00ff80;
+    height: 150px;
+}
+
+.caja10 {
+    background-color: #ff0080;
+    height: 150px;
+}
+
+.caja11 {
+    background-color: #80ff00;
+    height: 150px;
+}
+
+.caja12 {
+    background-color: #0080ff;
+    height: 150px;
+}
+
+.caja13 {
+    background-color: #ff9800;
+    height: 150px;
+}
+
+.caja14 {
+    background-color: #8a2be2;
+    height: 150px;
+}
+
+.caja15 {
+    background-color: #5f9ea0;
+    height: 150px;
+}
+
+.caja16 {
+    background-color: #d2691e;
+    height: 150px;
+}
+
+.caja17 {
+    background-color: #ff7f50;
+    height: 150px;
+}
+
+.caja18 {
+    background-color: #6495ed;
+    height: 150px;
+}
+
+.caja19 {
+    background-color: #dc143c;
+    height: 150px;
+}
+
+.caja20 {
+    background-color: #1a1aff;
+}
+
+.caja21 {
+    background-color: #006400;
+}
+
+.caja22 {
+    background-color: #8b008b;
+}
+
+.caja23 {
+    background-color: #ff8c00;
+}
+
+.caja24 {
+    background-color: #9932cc;
+}
+
+.caja25 {
+    background-color: #8b0000;
+}
+
+.caja26 {
+    background-color: #e9967a;
+}
+
+.caja27 {
+    background-color: #8fbc8f;
+}
+
+.caja28 {
+    background-color: #483d8b;
+}
+
+.caja29 {
+    background-color: #00ced1;
+}
+
+.caja30 {
+    background-color: #9400d3;
+}
+
+.caja31 {
+    background-color: #ff1493;
+}
+
+.caja32 {
+    background-color: #1e90ff;
+}
+
+.caja33 {
+    background-color: #b22222;
+}
+
+.caja34 {
+    background-color: #228b22;
+}
+
+.caja35 {
+    background-color: #daa520;
+}
+
+.caja36 {
+    background-color: #bf00bf;
+}
+
+.caja37 {
+    background-color: #4b0082;
+}
+
+.caja38 {
+    background-color: #7cfc00;
+}
+
+.caja39 {
+    background-color: #b8860b;
+}
+
+.caja40 {
+    background-color: #4682b4;
+}
+
+.caja41 {
+    background-color: #cd5c5c;
+}
+
+.caja42 {
+    background-color: #2e8b57;
+}
+
+.caja43 {
+    background-color: #db7093;
+}
+
+.caja44 {
+    background-color: #d2b48c;
+}
+
+.caja45 {
+    background-color: #20b2aa;
+}
+
+.caja46 {
+    background-color: #5f9ea0;
+}
+
+.caja47 {
+    background-color: #708090;
+}
+
+.caja48 {
+    background-color: #4682b4;
+}
+
+.caja49 {
+    background-color: #32cd32;
+}
+
+.caja50 {
+    background-color: #c71585;
+}
+
+.caja51 {
+    background-color: #66cdaa;
+}
+
+.caja52 {
+    background-color: #0000cd;
+}
+
+.caja53 {
+    background-color: #ba55d3;
+}
+
+.caja54 {
+    background-color: #9370db;
+}
+
+.caja55 {
+    background-color: #3cb371;
+}
+
+.caja56 {
+    background-color: #7b68ee;
+}
+
+.caja57 {
+    background-color: #00fa9a;
+}
+
+.caja58 {
+    background-color: #48d1cc;
+}
+
+.caja59 {
+    background-color: #e91e63;
+}
+
+.caja60 {
+    background-color: #ff5722;
+}
